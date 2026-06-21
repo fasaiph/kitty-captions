@@ -1,0 +1,26 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Caption overlays — preview</title>
+<style>
+  body { margin: 0; background: #111; font-family: -apple-system, system-ui, sans-serif; color: #ccc; }
+  h1 { font-weight: 600; padding: 16px 20px 0; font-size: 16px; color: #fff; }
+  p  { padding: 0 20px; font-size: 13px; color: #999; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 14px; padding: 16px 20px 40px; }
+  .cell {
+    position: relative; aspect-ratio: 16/9; border-radius: 10px; overflow: hidden;
+    /* a faux "glasses POV" backdrop so transparency is obvious */
+    background: linear-gradient(135deg, #3a5a40 0%, #5a7d52 40%, #a3b18a 70%, #dad7cd 100%);
+  }
+  .cell img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+  .name { position: absolute; top: 6px; left: 8px; font-size: 11px; color: rgba(255,255,255,.7); }
+</style>
+<h1>Caption overlays (1920×1080, transparent PNG)</h1>
+<p>Shown over a sample backdrop to confirm transparency + legibility. Composite these over your glasses footage in any editor.</p>
+<div class="grid">
+  <div class="cell"><span class="name">chocobo-cuddles</span><img src="chocobo-cuddles.png"></div>
+  <div class="cell"><span class="name">chocobo-happy</span><img src="chocobo-happy.png"></div>
+  <div class="cell"><span class="name">chocobo-sleepy</span><img src="chocobo-sleepy.png"></div>
+  <div class="cell"><span class="name">chocobo-welcome-home</span><img src="chocobo-welcome-home.png"></div>
+  <div class="cell"><span class="name">rufus-outside</span><img src="rufus-outside.png"></div>
+  <div class="cell"><span class="name">rufus-snacks</span><img src="rufus-snacks.png"></div>
+</div>

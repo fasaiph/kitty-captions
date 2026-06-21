@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Local agent / editor config
+.claude/
+
+# Xcode
+build/
+DerivedData/
+*.xcframework/
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+SourcePackages/
+
+# Misc
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
