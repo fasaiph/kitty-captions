@@ -1,10 +1,22 @@
 # 🐱 Kitty Captions
 
+![Kitty Captions](docs/hero.png)
+
 **Real-time "translation" for your cats — shown right on your Meta Ray-Ban Display glasses.**
 
 Teach the app a few examples of what your cat's behaviors *mean* ("by the food bowl = wants snacks"), and whenever your kitty looks that way again, a caption pops up on the glasses HUD in real time — so friends and cat sitters always know how they feel and what they want.
 
 > Built on the [Meta Wearables Device Access Toolkit](https://wearables.developer.meta.com) (DAT 0.7) for iOS.
+
+---
+
+## 🎥 Demo
+
+<!-- Drop a glasses-POV clip here: save it as docs/demo.gif and it'll render below -->
+<!-- ![Demo](docs/demo.gif) -->
+
+_Coming soon — a glasses-POV clip of captions popping up over Chocobo & Rufus._
+Sample caption cards (styled like the HUD, transparent PNGs for compositing over footage) live in [`overlays/`](overlays/).
 
 ---
 
